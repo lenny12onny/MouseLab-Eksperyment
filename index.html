@@ -1,0 +1,165 @@
+<HTML>
+<HEAD>
+<TITLE>Eksperyment MouselabWEB</TITLE>
+<script language=javascript src="mlweb.js"></SCRIPT>
+<link rel="stylesheet" href="mlweb.css" type="text/css">
+</head>
+
+<body onLoad="timefunction('onload','body','body')">
+
+<!--BEGIN TABLE STRUCTURE-->
+<SCRIPT language="javascript">
+//override defaults
+mlweb_outtype="CSV";
+mlweb_fname="undefined";
+tag = "a0^a1`"
+ + "b0^b1`"
+ + "c0^c1`"
+ + "d0^d1`"
+ + "e0^e1`"
+ + "f0^f1`"
+ + "g0^g1";
+
+txt = "Kandydat A^Kandydat B`"
+ + "Podatek 18%, wsparcie dla małych firm^Progresywny podatek do 32%, wsparcie dla dużych firm`"
+ + "Budowa farm wiatrowych i słonecznych^Utrzymanie elektrowni węglowych i gazowych`"
+ + "Zgoda na małżeństwa jednopłciowe^Małżeństwa tylko kobieta + mężczyzna`"
+ + "Ścisła współpraca z UE^Większa niezależność od UE`"
+ + "Profesjonalna armia i cyberbezpieczeństwo^Obowiązkowa służba wojskowa dla młodych mężczyzn`"
+ + "Oskarżony o plagiat pracy magisterskiej^Oskarżony o ukrywanie dochodów z własnej firmy";
+
+state = "0^0`"
+ + "1^1`"
+ + "1^1`"
+ + "1^1`"
+ + "1^1`"
+ + "1^1`"
+ + "1^1";
+
+box = "Kandydat A^Kandydat B`"
+ + "Podatki^Podatki`"
+ + "Energia^Energia`"
+ + "Prawa społeczne^Prawa społeczne`"
+ + "Stosunek do Unii Europejskiej^Stosunek do Unii Europejskiej`"
+ + "Armia^Armia`"
+ + "Skandal^Skandal";
+
+CBCol = "0^0";
+CBRow = "0^0^0^0^0^0^0";
+W_Col = "200^200";
+H_Row = "100^100^100^100^100^100^100";
+
+chkchoice = "nobuttons";
+btnFlg = 0;
+btnType = "radio";
+btntxt = "";
+btnstate = "";
+btntag = "";
+to_email = "bajtek9@gmail.com";
+colFix = false;
+rowFix = false;
+CBpreset = false;
+evtOpen = 1;
+evtClose = 1;
+chkFrm=false;
+warningTxt = "undefined";
+tmTotalSec = 60;
+tmStepSec = 1;
+tmWidthPx = 200;
+tmFill = true;
+tmShowTime = true;
+tmCurTime = 0;
+tmActive = false;
+tmDirectStart = true;
+tmMinLabel = "min";
+tmSecLabel = "sec";
+tmLabel = "Timer: ";
+
+//Delay: b0 b1 c0 c1 d0 d1 e0 e1 f0 f1 g0 g1
+delay = "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0`"
+ + "0^0^0^0^0^0^0^0^0^0^0^0";
+activeClass = "actTD";
+inactiveClass = "inactTD";
+boxClass = "boxTD";
+cssname = "mlweb.css";
+nextURL = "thanks.html";
+expname = "WyborKandydata7";
+randomOrder = false;
+recOpenCells = false;
+masterCond = 1;
+loadMatrices();
+</SCRIPT>
+<!--END TABLE STRUCTURE-->
+
+<FORM name="undefined" onSubmit="return checkForm(this)" method="POST" action="https://www.mouselabweb.org/mlwebmailer.php"><INPUT type=hidden name="procdata" value="">
+<input type=hidden name="subject" value="">
+<input type=hidden name="expname" value="">
+<input type=hidden name="nextURL" value="">
+<input type=hidden name="choice" value="">
+<input type=hidden name="condnum" value="">
+<input type=hidden name="to_email" value="">
+<!--BEGIN preHTML-->
+
+<!--END preHTML-->
+<!-- MOUSELAB TABLE -->
+<TABLE border=1>
+<TR>
+<!--cell a0(tag:a0)-->
+<TD align=center valign=middle><DIV ID="a0_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="a0_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="a0_td" align=center valign=center width=195 height=95 class="inactTD">Kandydat A</TD></TABLE></DIV><DIV ID="a0_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="a0_tdbox" align=center valign=center width=195 height=95 class="boxTD">Kandydat A</TD></TABLE></DIV><DIV ID="a0_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="a0" onClick="SwitchCont('a0',event)"><IMG NAME="a0" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell-->
+<!--cell a1(tag:a1)-->
+<TD align=center valign=middle><DIV ID="a1_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="a1_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="a1_td" align=center valign=center width=195 height=95 class="inactTD">Kandydat B</TD></TABLE></DIV><DIV ID="a1_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="a1_tdbox" align=center valign=center width=195 height=95 class="boxTD">Kandydat B</TD></TABLE></DIV><DIV ID="a1_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="a1" onClick="SwitchCont('a1',event)"><IMG NAME="a1" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell--></TR><TR>
+<!--cell b0(tag:b0)-->
+<TD align=center valign=middle><DIV ID="b0_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="b0_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="b0_td" align=center valign=center width=195 height=95 class="actTD">Podatek 18%, wsparcie dla małych firm</TD></TABLE></DIV><DIV ID="b0_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="b0_tdbox" align=center valign=center width=195 height=95 class="boxTD">Podatki</TD></TABLE></DIV><DIV ID="b0_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="b0" onClick="SwitchCont('b0',event)"><IMG NAME="b0" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell-->
+<!--cell b1(tag:b1)-->
+<TD align=center valign=middle><DIV ID="b1_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="b1_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="b1_td" align=center valign=center width=195 height=95 class="actTD">Progresywny podatek do 32%, wsparcie dla dużych firm</TD></TABLE></DIV><DIV ID="b1_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="b1_tdbox" align=center valign=center width=195 height=95 class="boxTD">Podatki</TD></TABLE></DIV><DIV ID="b1_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="b1" onClick="SwitchCont('b1',event)"><IMG NAME="b1" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell--></TR><TR>
+<!--cell c0(tag:c0)-->
+<TD align=center valign=middle><DIV ID="c0_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="c0_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="c0_td" align=center valign=center width=195 height=95 class="actTD">Budowa farm wiatrowych i słonecznych</TD></TABLE></DIV><DIV ID="c0_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="c0_tdbox" align=center valign=center width=195 height=95 class="boxTD">Energia</TD></TABLE></DIV><DIV ID="c0_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="c0" onClick="SwitchCont('c0',event)"><IMG NAME="c0" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell-->
+<!--cell c1(tag:c1)-->
+<TD align=center valign=middle><DIV ID="c1_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="c1_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="c1_td" align=center valign=center width=195 height=95 class="actTD">Utrzymanie elektrowni węglowych i gazowych</TD></TABLE></DIV><DIV ID="c1_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="c1_tdbox" align=center valign=center width=195 height=95 class="boxTD">Energia</TD></TABLE></DIV><DIV ID="c1_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="c1" onClick="SwitchCont('c1',event)"><IMG NAME="c1" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell--></TR><TR>
+<!--cell d0(tag:d0)-->
+<TD align=center valign=middle><DIV ID="d0_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="d0_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="d0_td" align=center valign=center width=195 height=95 class="actTD">Zgoda na małżeństwa jednopłciowe</TD></TABLE></DIV><DIV ID="d0_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="d0_tdbox" align=center valign=center width=195 height=95 class="boxTD">Prawa społeczne</TD></TABLE></DIV><DIV ID="d0_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="d0" onClick="SwitchCont('d0',event)"><IMG NAME="d0" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell-->
+<!--cell d1(tag:d1)-->
+<TD align=center valign=middle><DIV ID="d1_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="d1_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="d1_td" align=center valign=center width=195 height=95 class="actTD">Małżeństwa tylko kobieta + mężczyzna</TD></TABLE></DIV><DIV ID="d1_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="d1_tdbox" align=center valign=center width=195 height=95 class="boxTD">Prawa społeczne</TD></TABLE></DIV><DIV ID="d1_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="d1" onClick="SwitchCont('d1',event)"><IMG NAME="d1" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell--></TR><TR>
+<!--cell e0(tag:e0)-->
+<TD align=center valign=middle><DIV ID="e0_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="e0_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="e0_td" align=center valign=center width=195 height=95 class="actTD">Ścisła współpraca z UE</TD></TABLE></DIV><DIV ID="e0_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="e0_tdbox" align=center valign=center width=195 height=95 class="boxTD">Stosunek do Unii Europejskiej</TD></TABLE></DIV><DIV ID="e0_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="e0" onClick="SwitchCont('e0',event)"><IMG NAME="e0" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell-->
+<!--cell e1(tag:e1)-->
+<TD align=center valign=middle><DIV ID="e1_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="e1_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="e1_td" align=center valign=center width=195 height=95 class="actTD">Większa niezależność od UE</TD></TABLE></DIV><DIV ID="e1_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="e1_tdbox" align=center valign=center width=195 height=95 class="boxTD">Stosunek do Unii Europejskiej</TD></TABLE></DIV><DIV ID="e1_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="e1" onClick="SwitchCont('e1',event)"><IMG NAME="e1" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell--></TR><TR>
+<!--cell f0(tag:f0)-->
+<TD align=center valign=middle><DIV ID="f0_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="f0_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="f0_td" align=center valign=center width=195 height=95 class="actTD">Profesjonalna armia i cyberbezpieczeństwo</TD></TABLE></DIV><DIV ID="f0_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="f0_tdbox" align=center valign=center width=195 height=95 class="boxTD">Armia</TD></TABLE></DIV><DIV ID="f0_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="f0" onClick="SwitchCont('f0',event)"><IMG NAME="f0" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell-->
+<!--cell f1(tag:f1)-->
+<TD align=center valign=middle><DIV ID="f1_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="f1_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="f1_td" align=center valign=center width=195 height=95 class="actTD">Obowiązkowa służba wojskowa dla młodych mężczyzn</TD></TABLE></DIV><DIV ID="f1_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="f1_tdbox" align=center valign=center width=195 height=95 class="boxTD">Armia</TD></TABLE></DIV><DIV ID="f1_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="f1" onClick="SwitchCont('f1',event)"><IMG NAME="f1" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell--></TR><TR>
+<!--cell g0(tag:g0)-->
+<TD align=center valign=middle><DIV ID="g0_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="g0_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="g0_td" align=center valign=center width=195 height=95 class="actTD">Oskarżony o plagiat pracy magisterskiej</TD></TABLE></DIV><DIV ID="g0_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="g0_tdbox" align=center valign=center width=195 height=95 class="boxTD">Skandal</TD></TABLE></DIV><DIV ID="g0_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="g0" onClick="SwitchCont('g0',event)"><IMG NAME="g0" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell-->
+<!--cell g1(tag:g1)-->
+<TD align=center valign=middle><DIV ID="g1_cont" style="position: relative; height: 100px; width: 200px;"><DIV ID="g1_txt" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 1;"><TABLE><TD ID="g1_td" align=center valign=center width=195 height=95 class="actTD">Oskarżony o ukrywanie dochodów z własnej firmy</TD></TABLE></DIV><DIV ID="g1_box" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; clip: rect(0px 200px 100px 0px); z-index: 2;"><TABLE><TD ID="g1_tdbox" align=center valign=center width=195 height=95 class="boxTD">Skandal</TD></TABLE></DIV><DIV ID="g1_img" STYLE="position: absolute; left: 0px; top: 0px; height: 100px; width: 200px; z-index: 5;"><A HREF="javascript:void(0);" NAME="g1" onClick="SwitchCont('g1',event)"><IMG NAME="g1" SRC="transp.gif" border=0 width=200 height=100></A></DIV></DIV></TD>
+<!--end cell--></TR></TABLE>
+<!-- END MOUSELAB TABLE -->
+<!--BEGIN postHTML-->
+<!-- Begin HTML Choice: name=Ktorego kandydata wybierasz?-->
+<TABLE><TR><td align=center><INPUT TYPE=RADIO NAME='Ktorego kandydata wybierasz?' VALUE='1'></td><TD align=left>Kandydat A</TD></TR><TR><td align=center><INPUT TYPE=RADIO NAME='Ktorego kandydata wybierasz?' VALUE='2'></td><TD align=left>Kandydat B</TD></TR></TABLE>
+<!-- End HTML Choice: name=Ktorego kandydata wybierasz?-->
+
+<!--END postHTML--><INPUT type="submit" value="Zatwierdź wybór" onClick=timefunction('submit','submit','submit')></FORM></body></html>
